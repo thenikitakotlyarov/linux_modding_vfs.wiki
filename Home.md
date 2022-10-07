@@ -1,4 +1,4 @@
-# linux_modding_vfs Wiki
+# Linux Modding Virtual File System Wiki
 ### a virtual file system utility script toolbag for establishing, tracking, and running modded gaming setups on linux.
 
 
